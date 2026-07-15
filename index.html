@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natureza na Fazenda</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="./img/logo.png" alt="Logo Fazenda">
+        </div>
+        
+        <h1 class="main-title">Animes IA</h1>
+
+        <div class="audio-control">
+            <button id="btnPlayAudio" title="Ouvir Página"><i class="fas fa-volume-up"></i></button>
+            <select id="selectVoice" title="Escolher Voz">
+                <option value="female">Voz Feminina</option>
+                <option value="male">Voz Masculina</option>
+            </select>
+            <button id="btnThemeToggle" title="Alternar Modo Escuro/Claro">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+
+        <div class="menu-hamburger" id="menuToggle">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+
+        <nav class="nav-menu" id="navMenu">
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Galeria</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="slider-container" id="slider">
+        <div class="slider-wrapper" id="sliderWrapper">
+            <div class="slide"><img src="./img/chopper.jpg" alt="Natureza 1"></div>
+            <div class="slide"><img src="./img/goku.jpg" alt="Natureza 2"></div>
+            <div class="slide"><img src="./img/luffy.jpg" alt="Natureza 3"></div>
+            <div class="slide"><img src="./img/Naruto.jpg" alt="Natureza 4"></div>
+            <div class="slide"><img src="./img/sasuke.jpg" alt="Natureza 5"></div>
+            <div class="slide"><img src="./img/tanjiro.jpg" alt="Natureza 6"></div>
+            <div class="slide"><img src="./img/toji.jpg" alt="Natureza 7"></div>
+            <div class="slide"><img src="./img/hinata.jpg" alt="Natureza 8"></div>
+        </div>
+        <button class="prev-btn" id="prevBtn">&#10094;</button>
+        <button class="next-btn" id="nextBtn">&#10095;</button>
+    </section>
+
+    <section class="cards-section">
+    <h2 class="section-title">Nossas Atrações</h2>
+    <div class="cards-container">
+        
+        <div class="card">
+            <div class="card-img-wrapper">
+                <img src="./img/Naruto.jpg" alt="Ilustração do personagem Naruto Uzumaki sorrindo">
+            </div>
+            <h3>Naruto</h3>
+            <p>Explore águas cristalinas e revigorantes.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-img-wrapper">
+                <img src="./img/toji.jpg" alt="Ilustração do personagem Toji Fushiguro de Jujutsu Kaisen">
+            </div>
+            <h3>Toji</h3>
+            <p>Caminhos cercados por fauna e flora nativas.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-img-wrapper">
+                <img src="./img/luffy.jpg" alt="Ilustração do personagem Monkey D. Luffy de One Piece com seu chapéu de palha">
+            </div>
+            <h3>Luffy</h3>
+            <p>Interaja com a vida mansa do campo.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-img-wrapper">
+                <img src="./img/tanjiro.jpg" alt="Ilustração do personagem Tanjiro Kamado de Demon Slayer usando seu haori xadrez">
+            </div>
+            <h3>Tanjiro</h3>
+            <p>O conforto rústico que você merece.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-img-wrapper">
+                <img src="./img/goku.jpg" alt="Ilustração do personagem Goku de Dragon Ball sorrindo">
+            </div>
+            <h3>Goku</h3>
+            <p>O autêntico sabor da comida feita no fogão a lenha.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-img-wrapper">
+                <img src="./img/sasuke.jpg" alt="Ilustração do personagem Sasuke Uchiha com olhar sério">
+            </div>
+            <h3>Sasuke</h3>
+            <p>A vista mais bonita da região ao fim do dia.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-img-wrapper">
+                <img src="./img/hinata.jpg" alt="Ilustração da personagem Hinata Hyuga sorrindo timidamente">
+            </div>
+            <h3>Hinata</h3>
+            <p>Passeios guiados por toda a nossa extensão.</p>
+        </div>
+
+        <div class="card">
+            <div class="card-img-wrapper">
+                <img src="./img/chopper.jpg" alt="Ilustração do personagem Tony Tony Chopper de One Piece">
+            </div>
+            <h3>Chopper</h3>
+            <p>Frutas frescas colhidas diretamente do pé.</p>
+        </div>
+
+    </div>
+</section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-media">
+                <a href="#" class="social-icon facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon tiktok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Natureza na Fazenda. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5500999999999" class="whatsapp-btn" target="_blank" rel="noopener" title="Fale Conosco no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
